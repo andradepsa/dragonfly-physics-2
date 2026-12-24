@@ -1,0 +1,11 @@
+{
+  "project": "Dragonfly Physics",
+  "discipline": "Physics",
+  "volume": 2,
+  "repository": "dragonfly-physics-2",
+  "previous_volume": "dragonfly-physics",
+  "active_until_full": "dragonfly-physics",
+  "next_volume": "dragonfly-physics-2",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
